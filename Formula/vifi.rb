@@ -3,8 +3,8 @@ class Vifi < Formula
 
   desc "Universal Voice Layer for AI Agents, MCP, and macOS"
   homepage "https://voicefi.org"
-  url "https://github.com/atxatlarge-code/voicefi/archive/refs/heads/main.tar.gz"
-  version "0.1.0"
+  url "https://github.com/atxatlarge-code/voicefi/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "2ee0fff329aa61b58ffd43e932fbe503dbb72f0faa59882ae06f95c9f5f23e94"
   license "Apache-2.0"
 
   depends_on "python@3.12"
